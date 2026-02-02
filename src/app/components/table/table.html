@@ -1,0 +1,19 @@
+<div class="parent-com">
+  <table class="neo-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Book</th>
+        <th>Author</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let emp of products">
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.books }}</td>
+        <td>{{ emp.author }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

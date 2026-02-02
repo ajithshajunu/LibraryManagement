@@ -1,0 +1,12 @@
+<div class="card-cont">
+  <div *ngFor="let emp of users" class="card-jk">
+    <h3>{{ emp.name }}</h3>
+
+    <div class="card-info">
+      <p><span>📘 Book</span>{{ emp.books }}</p>
+      <p><span>✍️ Author</span>{{ emp.author }}</p>
+    </div>
+
+    <button class="card-btn">View Details</button>
+  </div>
+</div>
