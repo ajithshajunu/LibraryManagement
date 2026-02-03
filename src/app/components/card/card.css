@@ -14,7 +14,7 @@
   width: 240px;
   padding: 20px;
   border-radius: 16px;
-  background: linear-gradient(135deg, #ff4ecd, #ff0077);
+  background: linear-gradient(135deg, #c67c14, #3be0c7);
   color: #fff;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
   transition: all 0.3s ease;
@@ -68,7 +68,7 @@
   border: none;
   border-radius: 10px;
   background: #fff;
-  color: #ff0077;
+  color: #3be0c7;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;

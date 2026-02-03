@@ -20,7 +20,7 @@
 
 /* Header */
 .neo-table thead {
-  background: linear-gradient(135deg, #ff4ecd, #ff0077);
+  background: linear-gradient(135deg, #ca880e, #3be0c7);
 }
 
 .neo-table th {
@@ -35,7 +35,7 @@
 .neo-table td {
   padding: 16px;
   font-size: 17px;
-  color: #333;
+  color: #cb4444;
 }
 
 /* Row styling */
@@ -44,14 +44,14 @@
 }
 
 .neo-table tbody tr:nth-child(even) {
-  background: rgba(255, 0, 119, 0.05);
+  background: rgba(90, 57, 235, 0.05);
 }
 
 /* Hover animation */
 .neo-table tbody tr:hover {
   background: linear-gradient(90deg, #ffe6f2, #ffd1ea);
   transform: scale(1.015);
-  box-shadow: inset 0 0 0 1px rgba(255, 0, 119, 0.3);
+  box-shadow: inset 0 0 0 1px rgba(109, 225, 80, 0.3);
 }
 
 /* Rounded corners fix */
